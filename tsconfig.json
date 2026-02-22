@@ -1,0 +1,51 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "module": "node20",
+    "moduleResolution": "nodenext",
+    "skipLibCheck": true,
+    "lib": ["ES2020"],
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "verbatimModuleSyntax": true,
+    "allowJs": false,
+    "checkJs": false,
+    "jsx": "react",
+
+    "noEmit": true,
+    "esModuleInterop": true,
+    "declaration": true,
+    "noEmitOnError": true,
+    "incremental": true,
+
+    "strict": true,
+    "pretty": true,
+    "noFallthroughCasesInSwitch": true,
+    "forceConsistentCasingInFileNames": true,
+    "rewriteRelativeImportExtensions": true,
+    "erasableSyntaxOnly": true,
+    "noImplicitReturns": true,
+    "noImplicitOverride": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noUncheckedIndexedAccess": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noUncheckedSideEffectImports": true,
+
+    "paths": {
+      // Analyzer package
+      "@krapht/tiered-loader-analyzer": ["./packages/analyzer/src/index.ts"],
+      // Babel package
+      "@krapht/tiered-loader-babel": ["./packages/babel/src/index.ts"],
+      // Webpack package
+      "@krapht/tiered-loader-webpack": ["./packages/webpack/src/index.ts"],
+      // Runtime package
+      "@krapht/tiered-loader-runtime": ["./packages/runtime/src/index.ts"],
+      // Common/shared lib
+      "@repo/common": ["./common/src/index.ts"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules", "dist"]
+}

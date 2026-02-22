@@ -1,0 +1,56 @@
+{
+  "name": "@krapht/tiered-loader-runtime",
+  "version": "0.1.0",
+  "description": "Web runtime for tiered module loading system.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "author": {
+    "name": "Mostafa Shamsitabar",
+    "email": "mostafa.sh.coderino@gmail.com",
+    "url": "https://github.com/mimshins"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "volta": {
+    "node": "24.10.0",
+    "pnpm": "10.22.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mimshins/tiered-loader.git",
+    "directory": "packages/runtime"
+  },
+  "bugs": {
+    "url": "https://github.com/mimshins/tiered-loader/issues"
+  },
+  "files": [
+    "./dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "keywords": [
+    "code-splitting",
+    "lazy-loading",
+    "performance",
+    "runtime",
+    "web",
+    "import for display",
+    "import for after display",
+    "module-loading"
+  ],
+  "scripts": {
+    "test": "vitest run --root .",
+    "test:watch": "vitest  --root .",
+    "build": "tsdown",
+    "release": "pnpm publish . --tag latest --access public --no-git-checks"
+  }
+}
