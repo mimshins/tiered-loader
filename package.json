@@ -45,7 +45,7 @@
     "check:lint": "run-p check:lint:ts check:lint:ecma check:format check:cycles"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.0",
+    "@babel/core": "^7.29.6",
     "@eslint/js": "^9.39.1",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
